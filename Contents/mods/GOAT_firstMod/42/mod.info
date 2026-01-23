@@ -1,8 +1,6 @@
-id=PZMC-TEMPLATE
-name=PZMC-TEMPLATE
-description= 
+id=GOAT-TEST-MOD
+name=GOAT TEST MOD
+description= test mod for gunsmithing
 poster=poster.png
 tags=Build 42
 versionMin=42.0
-
-

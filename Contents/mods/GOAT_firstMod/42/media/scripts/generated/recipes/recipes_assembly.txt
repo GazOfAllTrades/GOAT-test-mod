@@ -5,7 +5,7 @@ module Base
         time = 600,
         SkillRequired = Maintenance:4,
         AutoLearnAll = Maintenance:6,
-        timedAction = AssemblingShotgun,
+        timedAction = ChoppingBlock_Hammer,
         Tags = AnySurfaceCraft,
         xpAward = Maintenance:40,
         category = Assembly,
