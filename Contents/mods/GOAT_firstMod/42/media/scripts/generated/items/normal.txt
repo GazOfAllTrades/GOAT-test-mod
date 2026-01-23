@@ -1,0 +1,38 @@
+module Base
+{
+    item SmoothboreShotgunBarrel
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        Weight = 2.0,
+        Icon = SteelBar_Whole,
+        StaticModel = SteelBarStock,
+        WorldStaticModel = SteelBarStock,
+        Tags = base:hasmetal;base:toolhead;base:steelmaterial;base:showcondition;base:smeltablesteellarge,
+        ConditionMax = 10,
+    }
+
+    item SawnOffShotgunBarrel
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        Weight = 1.5,
+        Icon = SteelBar_Half,
+        StaticModel = SteelBarHalfStock,
+        WorldStaticModel = SteelBarHalfStock,
+        Tags = base:hasmetal;base:toolhead;base:steelmaterial;base:showcondition;base:smeltablesteellarge,
+        ConditionMax = 10,
+    }
+
+    item shotgun_body
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        Weight = 3.0,
+        Icon = shotgun,
+        StaticModel = shotgun,
+        WorldStaticModel = shotgun,
+        Tags = base:hasmetal;base:showcondition,
+        ConditionMax = 10,
+    }
+}

@@ -1,0 +1,51 @@
+modules Base
+{
+    craftRecipe Forge_Smoothbore_shotgun_barrel
+    {
+        time = 400,
+        SkillRequired = Blacksmith:3,
+        NeedToBeLearn = true,
+        AutoLearnAll = Blacksmith:5,
+        timedAction = MakingSmoothboreShotgunBarrel,
+        xpAward = Blacksmith:30,
+        Tags = PrimitiveForge,
+        category = Weaponry,
+        inputs
+        {
+            item 3 tags[base:charcoal],
+            item 1 tags[base:SteelBar],
+            item 1 tags[base:tongs] mode:keep flags[MayDegradeLight],
+            item 1 tags[base:metalworkinghammer] mode:keep flags[MayDegradeLight],
+            item 1 tags[base:metalworkingchisel] mode:keep flags[MayDegradeLight],
+        }
+        outputs
+        {
+            item 1 Base.SmoothboreShotgunBarrel,
+        }
+    }
+
+    craftRecipe Forge_Sawn_Off_Shotgun_Barrel
+    {
+        time = 300,
+        SkillRequired = Blacksmith:3,
+        NeedToBeLearn = true,
+        AutoLearnAll = Blacksmith:5,
+        timedAction = MakingSawnOffShotgunBarrel,
+        xpAward = Blacksmith:20,
+        Tags = PrimitiveForge,
+        category = Weaponry,
+        inputs
+        {
+            item 3 tags[base:charcoal],
+            item 1 tags[base:SteelBarHalf],
+            item 1 tags[base:tongs] mode:keep flags[MayDegradeLight],
+            item 1 tags[base:metalworkinghammer] mode:keep flags[MayDegradeLight],
+            item 1 tags[base:metalworkingchisel] mode:keep flags[MayDegradeLight],
+
+        }
+        outputs
+        {
+            item 1 Base.SawnOffShotgunBarrel,
+        }
+    }
+}
